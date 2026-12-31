@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.72" stop-color="#eef2ff"/>
+      <stop offset="1" stop-color="#d8def9"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-60%" width="120%" height="220%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+  </defs>
+  <path d="M0,22 C28,12 54,30 82,22 C110,14 132,28 158,24 C188,19 202,8 232,21 C261,33 288,15 316,23 C345,31 364,18 390,20 C423,22 441,9 472,19 C504,29 522,28 548,21 C578,13 600,32 632,25 C659,19 681,10 709,21 C738,33 762,22 800,18 L800,44 L0,44 Z" fill="url(#snow)"/>
+  <path d="M0,28 C30,18 62,36 94,26 C128,16 146,31 178,27 C214,22 238,16 266,27 C296,39 328,22 356,28 C384,34 408,23 438,25 C468,27 492,19 522,27 C554,35 582,30 610,26 C640,21 668,35 700,28 C732,21 758,25 800,23 L800,44 L0,44 Z" fill="#ffffff" opacity="0.58" filter="url(#soft)"/>
+</svg>
